@@ -1,0 +1,5 @@
+node_modules/
+dist/
+tracktion_engine/
+*.log
+.DS_Store
